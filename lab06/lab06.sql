@@ -71,6 +71,7 @@ WHERE p.payment_total > i.items_total;
 SELECT COUNT(*) AS alternative_rows FROM lab06_alt;
 
 -- 4. Проверка эквивалентности: разность в обе стороны.
+-- Проверяли, что основной и альтернативный SQL-запросы возвращают одинаковые заказы.
 -- Сравниваем идентификаторы заказов: если обе разности пусты,
 -- основной и альтернативный запросы находят одни и те же заказы.
 SELECT 'main_minus_alt' AS check_direction, COUNT(*) AS different_orders
